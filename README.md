@@ -6,7 +6,7 @@
 
 Estudante de Engenharia de Software (5º semestre) · Brasília, DF 🇧🇷
 
-Desenvolvo **aplicativos mobile em Flutter** para problemas reais de empresas, integrados a APIs e bancos de dados.
+Estagiário de Desenvolvimento com experiência em tecnologia e interesse na construção de soluções de software. Atuo com desenvolvimento de aplicações, integração de sistemas e bancos de dados, explorando tecnologias como Flutter, Java, Python e SQL.
 
 <p>
   <a href="#-projetos-em-destaque"><img src="assets/btn-projetos.svg" alt="Projetos"></a>
