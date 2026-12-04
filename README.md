@@ -20,8 +20,7 @@ Estagiário de Desenvolvimento com experiência em tecnologia e interesse na con
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
 | **[SISCON Mobile](https://github.com/GuilhermeAlfeu/siscon-mobile)** | Aplicativo mobile de gestão de condomínios, desenvolvido para atender moradores, portaria e síndicos.
-**Minha contribuição:** responsável pelo desenvolvimento mobile utilizando Flutter e Dart, incluindo criação de interfaces, implementação de funcionalidades e integração dos recursos da aplicação. Também atuei na estruturação e desenvolvimento do banco de dados utilizando SQL.
-Projeto desenvolvido em parceria com Yan Pablo, responsável pela versão web. |
+**Minha contribuição:** responsável pelo desenvolvimento mobile utilizando Flutter e Dart, incluindo criação de interfaces, implementação de funcionalidades e integração dos recursos da aplicação. Também atuei na estruturação e desenvolvimento do banco de dados utilizando SQL. Projeto desenvolvido em parceria com Yan Pablo, responsável pela versão web. |
 | **[Gestão de Contratos (app)](https://github.com/GuilhermeAlfeu/gestao-contratos-app)** | App para escritórios de contabilidade: contratos, honorários, vigência, reajustes e alertas de prazo, com perfis de acesso e relatórios. Feito em parceria com [Yan Pablo](https://github.com/yanpablo-dev), que fez o sistema web. | Flutter, Dart |
 | **[Guia Git Colaborativo](https://github.com/GuilhermeAlfeu/guia-git-colaborativo)** | Guia interativo de Git e GitHub para iniciantes, em 6 capítulos. | Git, Markdown |
 | **[Transportadora (Lab. de Banco de Dados)](https://github.com/PROJETO-LAB-BD-UCB/PROJETO_LAB_BD_TRANPORTADORA)** | Sistema de gerenciamento de transportadora, envolvendo modelagem relacional, desenvolvimento de banco de dados, consultas SQL, segurança e auditoria. |
