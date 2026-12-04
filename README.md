@@ -1,16 +1,27 @@
-## Hi there 👋
+# Guilherme Alfeu
 
-<!--
-**GuilhermeAlfeu/GuilhermeAlfeu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software (5º semestre) · Brasília, DF 🇧🇷
 
-Here are some ideas to get you started:
+Desenvolvo **aplicativos mobile em Flutter** para problemas reais de empresas, integrados a APIs e bancos de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📱 Projetos em destaque
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| **[Gladston Ferreira Advocacia](https://github.com/GuilhermeAlfeu/Gladston-Ferreira-Advocacia)** | Site institucional de um escritório de advocacia. [▶ Abrir](https://gladston-ferreira-advocacia.vercel.app) | HTML, CSS, Vercel |
+| **[Guia Git Colaborativo](https://github.com/GuilhermeAlfeu/guia-git-colaborativo)** | Guia interativo de Git e GitHub para iniciantes, em 6 capítulos. | Git, Markdown |
+| **[Transportadora (Lab. de Banco de Dados)](https://github.com/PROJETO-LAB-BD-UCB/PROJETO_LAB_BD_TRANPORTADORA)** | Projeto acadêmico de modelagem e consulta de banco de dados. | Python, SQL |
+
+*Em breve: os apps mobile do SISCON e do Gestão de Contratos (Flutter), feitos em parceria com [Yan Pablo](https://github.com/yanpablo-dev).*
+
+## 🛠️ Tecnologias
+
+**Mobile:** Flutter · Dart  
+**Linguagens:** Java · C · Python · JavaScript  
+**Banco de dados:** SQL · MySQL · PostgreSQL  
+**Web e back-end:** HTML · CSS · FastAPI  
+**Ferramentas:** Git · GitHub · Vercel
+
+## 🏃 No momento
+
+Estagiário de desenvolvimento na Contelb, aprofundando em desenvolvimento mobile e integração com APIs.
