@@ -43,5 +43,4 @@ Estagiário de Desenvolvimento com experiência em tecnologia e interesse na con
 - Arquitetura e integração de sistemas.
 
 ## 🏃 No momento
-
-Estagiário de desenvolvimento na Contelb, aprofundando em desenvolvimento mobile e integração com APIs.
+Atuando como Estagiário de Desenvolvimento na Contelb, participando do desenvolvimento de soluções tecnológicas e aprimorando conhecimentos em desenvolvimento de software, integração de sistemas e APIs.
