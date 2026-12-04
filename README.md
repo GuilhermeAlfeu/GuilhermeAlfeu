@@ -35,6 +35,13 @@ Estagiário de Desenvolvimento com experiência em tecnologia e interesse na con
 **Dados e BI:** Power BI
 **Integração:** APIs REST
 
+## 📚 Atualmente estudando
+- Engenharia de Software.
+- Desenvolvimento de aplicações.
+- Engenharia de Dados.
+- Inteligência Artificial.
+- Arquitetura e integração de sistemas.
+
 ## 🏃 No momento
 
 Estagiário de desenvolvimento na Contelb, aprofundando em desenvolvimento mobile e integração com APIs.
