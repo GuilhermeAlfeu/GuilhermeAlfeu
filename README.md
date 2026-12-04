@@ -22,7 +22,7 @@ Estagiário de Desenvolvimento com experiência em tecnologia e interesse na con
 | **[SISCON Mobile](https://github.com/GuilhermeAlfeu/siscon-mobile)** | App de gestão de condomínios com áreas para morador, portaria e síndico: Central da Portaria, registro de entregas, perfil com foto e dados salvos no aparelho. Versão mobile do [SISCON](https://github.com/yanpablo-dev/SISCON), feita em parceria com [Yan Pablo](https://github.com/yanpablo-dev). | Flutter, Dart |
 | **[Gestão de Contratos (app)](https://github.com/GuilhermeAlfeu/gestao-contratos-app)** | App para escritórios de contabilidade: contratos, honorários, vigência, reajustes e alertas de prazo, com perfis de acesso e relatórios. Feito em parceria com [Yan Pablo](https://github.com/yanpablo-dev), que fez o sistema web. | Flutter, Dart |
 | **[Guia Git Colaborativo](https://github.com/GuilhermeAlfeu/guia-git-colaborativo)** | Guia interativo de Git e GitHub para iniciantes, em 6 capítulos. | Git, Markdown |
-| **[Transportadora (Lab. de Banco de Dados)](https://github.com/PROJETO-LAB-BD-UCB/PROJETO_LAB_BD_TRANPORTADORA)** | Projeto acadêmico de modelagem e consulta de banco de dados. | Python, SQL |
+| **[Transportadora (Lab. de Banco de Dados)](https://github.com/PROJETO-LAB-BD-UCB/PROJETO_LAB_BD_TRANPORTADORA)** | Sistema de gerenciamento de transportadora, envolvendo modelagem relacional, desenvolvimento de banco de dados, consultas SQL, segurança e auditoria. |
 | **[Gladston Ferreira Advocacia](https://github.com/GuilhermeAlfeu/Gladston-Ferreira-Advocacia)** | Meu primeiro projeto na universidade (1º semestre): site institucional de um escritório de advocacia. [▶ Abrir](https://gladston-ferreira-advocacia.vercel.app) | HTML, CSS, Vercel |
 
 ## 🛠️ Tecnologias
