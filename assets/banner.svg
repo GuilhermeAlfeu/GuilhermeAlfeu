@@ -45,7 +45,7 @@
 
 <!-- texto -->
 <text x="60" y="118" class="mono" font-size="14" letter-spacing="3" fill="#ff8a2a">MATCH DAY // CÓDIGO EM CAMPO</text>
-<text x="56" y="182" class="sans" font-size="50" font-weight="800" fill="#f6eee7">Opa, eu sou o Guilherme <tspan fill="#ffc078">⚽</tspan></text>
+<text x="56" y="182" class="sans" font-size="50" font-weight="800" fill="#f6eee7">Opa, eu sou o Guilherme <tspan fill="#ffc078">💻</tspan></text>
 <text x="60" y="220" class="sans" font-size="19" fill="#bfa995">Guilherme Alfeu · estudante de Engenharia de Software</text>
 <text x="60" y="258" class="sans" font-size="21" fill="#f6eee7">sistemas que resolvem problemas reais — jogando sério em cada linha.</text>
 
