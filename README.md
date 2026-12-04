@@ -1,8 +1,19 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Opa, eu sou o Guilherme! — desenvolvedor em pixel art programando no notebook" width="100%">
+</p>
+
 # Guilherme Alfeu
 
 Estudante de Engenharia de Software (5º semestre) · Brasília, DF 🇧🇷
 
 Desenvolvo **aplicativos mobile em Flutter** para problemas reais de empresas, integrados a APIs e bancos de dados.
+
+<p>
+  <a href="#-projetos-em-destaque"><img src="assets/btn-projetos.svg" alt="Projetos"></a>
+  <a href="#%EF%B8%8F-tecnologias"><img src="assets/btn-tecnologias.svg" alt="Tecnologias"></a>
+  <a href="#-no-momento"><img src="assets/btn-andamento.svg" alt="Em andamento"></a>
+</p>
+
 
 ## 📱 Projetos em destaque
 
