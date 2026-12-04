@@ -24,6 +24,7 @@ Estagiário de Desenvolvimento com experiência em tecnologia e interesse na con
 | **[Guia Git Colaborativo](https://github.com/GuilhermeAlfeu/guia-git-colaborativo)** | Guia interativo de Git e GitHub para iniciantes, em 6 capítulos. | Git, Markdown |
 | **[Transportadora (Lab. de Banco de Dados)](https://github.com/PROJETO-LAB-BD-UCB/PROJETO_LAB_BD_TRANPORTADORA)** | Projeto acadêmico de modelagem e consulta de banco de dados. | Python, SQL |
 | **[Gladston Ferreira Advocacia](https://github.com/GuilhermeAlfeu/Gladston-Ferreira-Advocacia)** | Meu primeiro projeto na universidade (1º semestre): site institucional de um escritório de advocacia. [▶ Abrir](https://gladston-ferreira-advocacia.vercel.app) | HTML, CSS, Vercel |
+
 ## 🛠️ Tecnologias
 
 **Mobile:** Flutter · Dart  
@@ -31,6 +32,8 @@ Estagiário de Desenvolvimento com experiência em tecnologia e interesse na con
 **Banco de dados:** SQL · MySQL · PostgreSQL  
 **Web e back-end:** HTML · CSS · FastAPI  
 **Ferramentas:** Git · GitHub · Vercel
+**Dados e BI:** Power BI
+**Integração:** APIs REST
 
 ## 🏃 No momento
 
