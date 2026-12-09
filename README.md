@@ -21,7 +21,7 @@ Estagiário de Desenvolvimento com experiência em tecnologia e interesse na con
 Aplicativo de gestão de condomínios para moradores, portaria e síndico.
 
 **Minha parte**
-- Desenvolvimento do aplicativo mobile em Flutter
+- Desenvolvimento completo do aplicativo mobile em Flutter
 - Telas e fluxos de morador, portaria e síndico
 - Central da Portaria e registro de entregas
 - Estruturação do banco de dados em SQL
