@@ -83,7 +83,3 @@ Aplicativo para escritórios de contabilidade controlarem os contratos dos clien
 ## 🏃 No momento
 Atuando como Estagiário de Desenvolvimento na Contelb, participando do desenvolvimento de soluções tecnológicas e aprimorando conhecimentos em desenvolvimento de software, integração de sistemas e APIs.
 
-
-
-
-![TESTE](https://img.shields.io/badge/teste-F2C811?style=flat-square&logo=teste&logoColor=white)
