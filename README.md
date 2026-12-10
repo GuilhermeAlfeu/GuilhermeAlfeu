@@ -86,4 +86,4 @@ Atuando como Estagiário de Desenvolvimento na Contelb, participando do desenvol
 
 
 
-![TESTE](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=teste&logoColor=white)
+![TESTE](https://img.shields.io/badge/teste-F2C811?style=flat-square&logo=teste&logoColor=white)
