@@ -27,7 +27,7 @@ Aplicativo de gestão de condomínios para moradores, portaria e síndico.
 - Estruturação do banco de dados em SQL
 - Testes automatizados
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 🤝 Em parceria com [Yan Pablo](https://github.com/yanpablo-dev), responsável pela versão web · [📂 Ver código](https://github.com/GuilhermeAlfeu/siscon-mobile)
 
